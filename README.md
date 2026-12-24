@@ -42,23 +42,23 @@
 - **More flexible patches** — one patch can target multiple apps and App Groups, find the matching data on each device, and apply the portions available on that device.
 - **User-configurable patches** — creators can expose text fields, switches, and choices. Patches can replace files, edit plist/JSON content, and optionally use a password.
 - **Safer recovery** — improved backup, reset, restore, and active-patch removal flows, with clearer feedback after every action.
-- **Dialer themes** — `.3105pass` packages can follow the light, dark, and bold keypad style detected on the device.
+- **Dialer themes** — `.3168pass` packages can follow the light, dark, and bold keypad style detected on the device.
 - **Repository wallpapers** — download and manage `.tendies` packages in the app, view images inside package descriptions, and remove installed wallpapers from Installed.
 - **A redesigned Files experience** — clear Workspace, Application, and App Group areas, plus hidden files, tabs, favorites, file information, and a simple plist editor.
-- **Installable 3105 features** — Cleaner can be installed or removed like other content; supported iOS 27 builds also offer Lock Screen Footnote and Supervised mode.
+- **Installable 3168 features** — Cleaner can be installed or removed like other content; supported iOS 27 builds also offer Lock Screen Footnote and Supervised mode.
 - **Clearer interface and status** — Home, Sources, package details, and Installed now share one visual language and explain compatibility, downloads, installation, and errors more clearly.
 
-Compared with 1.1.1, version 2.0 turns 3105 from a collection of separate tools into one place to discover, install, and manage content.
+Compared with 1.1.1, version 2.0 turns 3168 from a collection of separate tools into one place to discover, install, and manage content.
 
 ## Highlights
 
-- **Repository marketplace** — browse multiple sources and install supported content directly in 3105.
-- **Installed library** — keep patches, wallpapers, dialer themes, and 3105 features together with clear type labels and package icons.
+- **Repository marketplace** — browse multiple sources and install supported content directly in 3168.
+- **Installed library** — keep patches, wallpapers, dialer themes, and 3168 features together with clear type labels and package icons.
 - **Application and App Group browser** — locate app data by a recognizable app name or stable identifier.
 - **File operations** — search, preview, share, import, copy, move, rename, delete, create and extract ZIP archives, use tabs, and save favorites.
-- **Portable `.3105` patches** — target multiple apps or App Groups, expose user choices, use optional passwords, and restore original files after use.
-- **Additional packages** — install `.3105pass` dialer themes, `.tendies` wallpapers, and built-in 3105 features.
-- **No jailbreak installation** — 3105 does not install a persistent jailbreak, bootstrap, or daemon and does not inject code into third-party apps. Because it still uses device exploits and can modify app data, no universal guarantee can be made against every app's integrity or jailbreak-detection policy.
+- **Portable `.3168` patches** — target multiple apps or App Groups, expose user choices, use optional passwords, and restore original files after use.
+- **Additional packages** — install `.3168pass` dialer themes, `.tendies` wallpapers, and built-in 3168 features.
+- **No jailbreak installation** — 3168 does not install a persistent jailbreak, bootstrap, or daemon and does not inject code into third-party apps. Because it still uses device exploits and can modify app data, no universal guarantee can be made against every app's integrity or jailbreak-detection policy.
 - **Localized interface** — English, Vietnamese, and Simplified Chinese.
 
 ## Compatibility
@@ -89,7 +89,7 @@ Unlisted iOS 27 builds are marked unsupported rather than assumed compatible. Th
 ```text
 3168/
 ├── ThreeOneOSFive/          # SwiftUI app, helpers, native bridges, localizations
-├── ThreeOneOSFive.xcodeproj # Xcode project and 3105 scheme
+├── ThreeOneOSFive.xcodeproj # Xcode project and 3168 scheme
 └── docs/images/             # Repository artwork and current UI previews
 ```
 
