@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/app-icon.png" width="132" alt="3105 app icon">
+  <img src="docs/images/https://th.bing.com/th/id/OIP.IbBAzFylHrW6AU0lVR60kAHaF7?w=241&h=230&c=7&r=0&o=7&pid=1.7&rm=3" width="132" alt="3168 app icon">
 </p>
 
 <h1 align="center">3168</h1>
