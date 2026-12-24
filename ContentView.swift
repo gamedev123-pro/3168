@@ -19,7 +19,7 @@ struct ContentView: View {
                 VStack {
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("LIGHT WARS AR")
+                            Text("sam vong")
                                 .font(.title2.bold())
                                 .foregroundStyle(.red)
 
@@ -68,7 +68,7 @@ struct ContentView: View {
 
                         setting("ESP TARGETS", value: $esp)
                         setting("NAME TAGS", value: $nameTags)
-                        setting("AIM ASSIST DEMO", value: $aimAssist)
+                        setting("AIM ASSIST ", value: $aimAssist)
 
                         Text("PRIVATE AR SANDBOX")
                             .font(.caption2)
