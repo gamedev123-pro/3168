@@ -28,11 +28,11 @@
 ## Preview
 
 <p align="center">
-  <img src="docs/images/home-2.0.png" width="245" alt="3105 2.0 Home">
+  <img src="docs/images/home-2.0.png" width="245" alt="3168 2.0 Home">
   &nbsp;
-  <img src="docs/images/sources-2.0.png" width="245" alt="3105 2.0 Sources">
+  <img src="docs/images/sources-2.0.png" width="245" alt="3168 2.0 Sources">
   &nbsp;
-  <img src="docs/images/installed-2.0.png" width="245" alt="3105 2.0 Installed library">
+  <img src="docs/images/installed-2.0.png" width="245" alt="3168 2.0 Installed library">
 </p>
 
 ## What's new in 2.0
@@ -63,7 +63,7 @@ Compared with 1.1.1, version 2.0 turns 3105 from a collection of separate tools 
 
 ## Compatibility
 
-3105 enables device-level features only for builds explicitly verified by the project:
+3168 enables device-level features only for builds explicitly verified by the project:
 
 | System | Verified range/builds |
 | --- | --- |
@@ -87,7 +87,7 @@ Unlisted iOS 27 builds are marked unsupported rather than assumed compatible. Th
 ## Project layout
 
 ```text
-3105/
+3168/
 ├── ThreeOneOSFive/          # SwiftUI app, helpers, native bridges, localizations
 ├── ThreeOneOSFive.xcodeproj # Xcode project and 3105 scheme
 └── docs/images/             # Repository artwork and current UI previews
